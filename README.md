@@ -33,7 +33,7 @@ An end-to-end **HR analytics report** built in Power BI. It turns three Excel so
 
 | Overview | Recruitment Channels | Trends |
 |---|---|---|
-| ![Overview](images/01_overview.png) | ![Recruitment Channels](images/02_recruitment_channels.png) | ![Trends](images/03_trends.png) |
+| ![Overview](screenshots/1.png) | ![Recruitment Channels](screenshots/2.png) | ![Trends](screenshots/3.png) |
 
 **Video walkthrough:** _add your LinkedIn post / video link here_
 
